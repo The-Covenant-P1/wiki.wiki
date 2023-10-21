@@ -6,8 +6,8 @@ An exclusive, elite **team**, oath-bound to **fight** for each other’s **succe
 
 ## What we do
 ** **
-:one: We make **commercial games** players actually want to play in **very short timelines**.
-:two: We **push **by any means to help each other **enter **the game **industry**.
+1️⃣ We make **commercial games** players actually want to play in **very short timelines**.
+2️⃣ We **push** by any means to help each other **enter** the game **industry**.
 
 ## Join us:
 
